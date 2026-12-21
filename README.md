@@ -16,6 +16,11 @@ I am developing this application in my spare time.
 
 **This project is in its early stages so expect bugs.**
 
+上游修改：修改了gif 媒体库poster支持；加入pgs和ass字幕的支持。
+
+---
+这些链接将指向原作者的发布，我自己仅在release发布。
+
 [<img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80">](https://play.google.com/store/apps/details?id=dev.jdtech.jellyfin)
 [<img src="https://user-images.githubusercontent.com/32322857/219019331-027a6775-7362-44bb-a026-281f71e9b37b.png" alt="Available at Amazon Appstore" height="80">](https://www.amazon.com/gp/product/B0BTWC8DNZ)
 [<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/dev.jdtech.jellyfin)
