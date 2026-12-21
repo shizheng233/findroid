@@ -16,7 +16,7 @@ I am developing this application in my spare time.
 
 **This project is in its early stages so expect bugs.**
 
-上游修改：修改了gif 媒体库poster支持；加入pgs和ass字幕的支持。
+上游修改：修改了gif 媒体库poster支持；加入pgs和ass字幕的支持。本软件包名不同，故而可以和上游软件共存。
 
 ---
 这些链接将指向原作者的发布，我自己仅在release发布。
